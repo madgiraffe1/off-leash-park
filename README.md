@@ -1,14 +1,18 @@
-# 撒手没 · Off Leash
+# Off Leash · 撒手没
 
-**[直接开玩](https://madgiraffe1.github.io/off-leash-park/?lang=zh)** · [Play in English](https://madgiraffe1.github.io/off-leash-park/?lang=en)
+**[▶ Play in your browser · 直接开玩](https://madgiraffe1.github.io/off-leash-park/)**
 
-挑一条狗，把绳子从主人手里拽出去。接下来五分钟，整座公园都是你的游乐场。天黑回家，看看今天要赔多少钱。
+Pick a dog, slip the leash and turn five minutes in the park into your human’s most expensive walk.
 
-- **电脑**　WASD 移动，鼠标转向，按住 Shift 冲刺挣脱牵绳。空格跳跃，被抓时连按挣脱。E 互动，F 汪一声，Esc 暂停。
-- **手机**　横屏游玩。左手把摇杆推到底冲刺，右手滑动画面转向。
+Use **Language** on the main menu to switch between English, 简体中文, 日本語, 한국어, Español, Português, Français and Deutsch. Your choice is saved on this device.
 
-游戏支持八种语言。首次打开需要加载公园和角色资源，建议使用支持 WebGL 2 的现代浏览器。
+- **Desktop** — Move with WASD and look around with the mouse. Hold Shift to sprint and break free. Press Space to jump, E to interact, F to bark and Esc to pause.
+- **Mobile** — Turn your phone sideways. Push the left stick all the way to sprint and swipe on the right to turn.
 
-This repository hosts the playable web build. On desktop, hold W and Shift to break free. On mobile, turn your phone sideways and push the stick all the way.
+挑一条狗，从主人手里挣脱牵绳。接下来五分钟，整座公园都是你的游乐场。天黑回家，看看今天要赔多少钱。
 
-[素材来源与许可 · Credits](https://madgiraffe1.github.io/off-leash-park/credits.html) · [Third-party notices](NOTICE.txt)
+主菜单最后一项 **Language** 可切换八种语言。电脑按住 W 和 Shift 冲刺挣脱牵绳，手机横屏把摇杆推到底。
+
+[<img src="play.png" width="176" alt="Scan to play Off Leash · 扫码开玩">](https://madgiraffe1.github.io/off-leash-park/)
+
+[Credits · 素材来源与许可](https://madgiraffe1.github.io/off-leash-park/credits.html) · [Third-party notices](NOTICE.txt)
